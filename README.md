@@ -1,2 +1,6 @@
-# PG-Website-Clean
-Business Website
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
